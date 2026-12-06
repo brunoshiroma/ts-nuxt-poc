@@ -968,13 +968,22 @@
     "@intlify/message-compiler" "11.4.18"
     "@intlify/shared" "11.4.18"
 
-"@intlify/core@^11.1.12", "@intlify/core@^11.4.8":
-  version "11.4.18"
-  resolved "https://registry.yarnpkg.com/@intlify/core/-/core-11.4.18.tgz#87fb03498e01aa55519c64683a2c9bdb6824ff31"
-  integrity sha512-gpgBRwnQZ1iYrZ+woDFefXa66vZbZLQ6LRvr2LS+i4ZNkGhR+gjGsDZL4fnWgaILLMOXLbJTLUzH9appMhSgTg==
+"@intlify/core-base@11.4.26":
+  version "11.4.26"
+  resolved "https://registry.yarnpkg.com/@intlify/core-base/-/core-base-11.4.26.tgz#06286783e83989d7c14ed26efd955483d63c824c"
+  integrity sha512-ic9veHqoOc28y3cyrQuOfLKUOcChqzqlPydA+ZcQ4PlVh56uwIkQ4wEzmtG65YgHU4lHGCbuHnh7+SdClvyTAA==
   dependencies:
-    "@intlify/core-base" "11.4.18"
-    "@intlify/shared" "11.4.18"
+    "@intlify/devtools-types" "11.4.26"
+    "@intlify/message-compiler" "11.4.26"
+    "@intlify/shared" "11.4.26"
+
+"@intlify/core@^11.1.12", "@intlify/core@^11.4.8":
+  version "11.4.26"
+  resolved "https://registry.yarnpkg.com/@intlify/core/-/core-11.4.26.tgz#ce92da3349db36a13c84aa340a6ed27e3f2af1c1"
+  integrity sha512-wCxCM5Ym6iSAKmwXcM+r1+DTyfdU+HMfDXo4d3QgQc+UGzBG/AKK1Ruj9yE9QRYCX+s9X+owA6nxxbrxDXktkA==
+  dependencies:
+    "@intlify/core-base" "11.4.26"
+    "@intlify/shared" "11.4.26"
 
 "@intlify/devtools-types@11.4.18":
   version "11.4.18"
@@ -983,6 +992,14 @@
   dependencies:
     "@intlify/core-base" "11.4.18"
     "@intlify/shared" "11.4.18"
+
+"@intlify/devtools-types@11.4.26":
+  version "11.4.26"
+  resolved "https://registry.yarnpkg.com/@intlify/devtools-types/-/devtools-types-11.4.26.tgz#ea6782875d6684aa33c472d953635cdc0d139c16"
+  integrity sha512-utB0ERqfSlMK9Aj0f35Eu9NlcKysO63vKhlzFltSMb6Quyr4Eu/jPwD0BeRfrGESZg8XMGHAzAaMdD9OfiWbxQ==
+  dependencies:
+    "@intlify/core-base" "11.4.26"
+    "@intlify/shared" "11.4.26"
 
 "@intlify/h3@^0.7.4":
   version "0.7.4"
@@ -1000,10 +1017,23 @@
     "@intlify/shared" "11.4.18"
     source-map-js "^1.0.2"
 
+"@intlify/message-compiler@11.4.26":
+  version "11.4.26"
+  resolved "https://registry.yarnpkg.com/@intlify/message-compiler/-/message-compiler-11.4.26.tgz#fe402ed1d0050ba8c8eb8e276bf08e4720a82bde"
+  integrity sha512-w8owc1F08cUN8+FhUSHhDo8kHD5kAv/LzJovF+7L6MgRWQdE5xY1PEVGpn5eDAEn0QNRYMblADuemcRR7HMs8g==
+  dependencies:
+    "@intlify/shared" "11.4.26"
+    source-map-js "^1.2.2"
+
 "@intlify/shared@11.4.18", "@intlify/shared@^11.4.8", "@intlify/shared@~11.4.15":
   version "11.4.18"
   resolved "https://registry.yarnpkg.com/@intlify/shared/-/shared-11.4.18.tgz#98ecf5d97f9c5fe845fd5de297beba33c790d24d"
   integrity sha512-8q7UR/eAFP0xOZndaClKYeh/lWkcIPOZkWsU85CMR9BYLjTeaENpAFWfFBvuUI8fFz0BDtZvR/fgbwiiQaqcDg==
+
+"@intlify/shared@11.4.26":
+  version "11.4.26"
+  resolved "https://registry.yarnpkg.com/@intlify/shared/-/shared-11.4.26.tgz#0284786c9abf4d32ff210fb37728fccd8ac82e33"
+  integrity sha512-+b/UdBLxrV/vsOJhs42egloedqh5gmxlQ7HAB9+PRG1XHHq78vK7Fb/Yn0zccLnUAWbKlncXyHWPx1HoIxJoiQ==
 
 "@intlify/unplugin-vue-i18n@^11.2.4":
   version "11.2.8"
@@ -5449,12 +5479,12 @@ mimic-fn@^4.0.0:
   resolved "https://registry.yarnpkg.com/mimic-fn/-/mimic-fn-4.0.0.tgz#60a90550d5cb0b239cca65d893b1a53b29871ecc"
   integrity sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==
 
-minimatch@^11.0.1, minimatch@^11.0.2, minimatch@^11.0.3, minimatch@^11.0.4, minimatch@^11.0.5:
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.5.tgz#29589e94fc4d84193b2a31b082b0ec67b5ea1d42"
-  integrity sha512-EtRVibbrxKpVtc71hv0u0lbGUzBpuX3AMt2A2Xi/FYIvqGy89S0aUce5DYiCqwKwHbVzTjW6FyOZBnLJtM5dXA==
+minimatch@^10.2.2, minimatch@^10.2.4, minimatch@^10.2.6:
+  version "10.2.6"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-10.2.6.tgz#fd956bbe0b77241e9f15ac5dccb1c638060968ef"
+  integrity sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==
   dependencies:
-    brace-expansion "^3.0.0"
+    brace-expansion "^5.0.8"
 
 "minimatch@^9.0.3 || ^10.1.2 || ^11.0.1":
   version "11.0.5"
